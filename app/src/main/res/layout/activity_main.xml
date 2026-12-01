@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F5F5DC"
+    android:orientation="vertical"
+    tools:context=".MainActivity">
+
+    <TextView
+        android:id="@+id/tvTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#A52A2A"
+        android:gravity="center"
+        android:padding="12dp"
+        android:text="Gra w kości. Autor 00000000000"
+        android:textColor="#FFFFFF"
+        android:textSize="24sp"
+        android:textStyle="bold" />
+
+    <Button
+        android:id="@+id/btnRoll"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="12dp"
+        android:layout_marginBottom="12dp"
+        android:backgroundTint="#D2691E"
+        android:paddingHorizontal="24dp"
+        android:paddingVertical="10dp"
+        android:text="RZUĆ KOŚĆMI"
+        android:textColor="#FFFFFF" />
+
+    <LinearLayout
+        android:id="@+id/diceContainer"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#FFFFFF"
+        android:gravity="center"
+        android:orientation="horizontal"
+        android:paddingVertical="10dp">
+
+        <ImageView
+            android:id="@+id/ivDice1"
+            android:layout_width="0dp"
+            android:layout_height="60dp"
+            android:layout_margin="9dp"
+            android:layout_weight="1"
+            android:contentDescription="Kostka 1"
+            android:scaleType="fitCenter"
+            app:srcCompat="@drawable/question" />
+
+        <ImageView
+            android:id="@+id/ivDice2"
+            android:layout_width="0dp"
+            android:layout_height="60dp"
+            android:layout_margin="9dp"
+            android:layout_weight="1"
+            android:contentDescription="Kostka 2"
+            android:scaleType="fitCenter"
+            app:srcCompat="@drawable/question" />
+
+        <ImageView
+            android:id="@+id/ivDice3"
+            android:layout_width="0dp"
+            android:layout_height="60dp"
+            android:layout_margin="9dp"
+            android:layout_weight="1"
+            android:contentDescription="Kostka 3"
+            android:scaleType="fitCenter"
+            app:srcCompat="@drawable/question" />
+
+        <ImageView
+            android:id="@+id/ivDice4"
+            android:layout_width="0dp"
+            android:layout_height="60dp"
+            android:layout_margin="9dp"
+            android:layout_weight="1"
+            android:contentDescription="Kostka 4"
+            android:scaleType="fitCenter"
+            app:srcCompat="@drawable/question" />
+
+        <ImageView
+            android:id="@+id/ivDice5"
+            android:layout_width="0dp"
+            android:layout_height="60dp"
+            android:layout_margin="9dp"
+            android:layout_weight="1"
+            android:contentDescription="Kostka 5"
+            android:scaleType="fitCenter"
+            app:srcCompat="@drawable/question" />
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/tvRollScore"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="14dp"
+        android:layout_marginBottom="10dp"
+        android:gravity="center"
+        android:text="Wynik tego losowania: 0"
+        android:textColor="#000000"
+        android:textSize="18sp" />
+
+    <TextView
+        android:id="@+id/tvGameScore"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="10dp"
+        android:layout_marginBottom="14dp"
+        android:gravity="center"
+        android:text="Wynik gry: 0"
+        android:textColor="#000000"
+        android:textSize="18sp" />
+
+    <Button
+        android:id="@+id/btnReset"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="10dp"
+        android:layout_marginBottom="10dp"
+        android:backgroundTint="#D2691E"
+        android:paddingHorizontal="24dp"
+        android:paddingVertical="10dp"
+        android:text="RESETUJ WYNIK"
+        android:textColor="#FFFFFF" />
+
+</LinearLayout>
